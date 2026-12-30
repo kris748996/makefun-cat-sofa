@@ -51,7 +51,8 @@ python3 main.py
 
 Writes the image to `/output/entry.png` (creating the directory if
 needed), falling back to `./entry.png` next to the script if `/output`
-is not writable. A preview copy is always dropped beside the script.
+is not writable.
+In the sandbox the entry writes `/output/entry.png`; the preview copy beside the script is best-effort only and is skipped if the repo is read-only.
 
 ## License
 
